@@ -1,4 +1,4 @@
-# Coffee Mode
+# Coffee Mode: keep your Mac awake from the menu bar
 
 **One switch that keeps your Mac awake.** A coffee cup in the menu bar: flip it to Turbo and nothing sleeps, dims or starts a screensaver. Flip it back and the Mac behaves as if nothing happened.
 
@@ -53,6 +53,10 @@ This compiles `src/main.swift`, builds `Coffee Mode.app` and installs it in `/Ap
 ## How it was made
 
 I am not a programmer. I decided what the app should do and how it should feel, and tested it on my own long runs. An AI coding assistant (Claude Code) wrote the Swift.
+
+## About the author
+
+Built by **Ali Razavi**, an AI implementation and customer success specialist working with voice AI and AI agents. More of my apps are on [my GitHub profile](https://github.com/kalrazavi), and you can find me on [LinkedIn](https://www.linkedin.com/in/ali-razavi-k/).
 
 ## Changelog
 Every version of Coffee Mode.
